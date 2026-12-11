@@ -1,5 +1,7 @@
 # alsur.dev
 
+[![alsur.dev: webs, tiendas y programas para pymes](alsur-dev.png)](https://alsur.dev)
+
 alsur.dev es el estudio de software de Santiago Bermejo, en Almería (España). Hago productos propios con IA y desarrollo a medida para empresas de toda Europa.
 
 Este repositorio es el índice público de lo que hace el estudio. El código de los productos y de los clientes es privado.
